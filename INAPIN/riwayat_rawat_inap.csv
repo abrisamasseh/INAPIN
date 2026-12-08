@@ -1,0 +1,10 @@
+tanggal,no nota,jenis transaksi,nomor kamar,tipe kamar,pasien,tgl masuk,tgl keluar,hari terpakai,total tagihan,dana kembali,no rekening pasien
+2026-12-07,K001.VIP.R03,Pembayaran Reservasi,K001,VIP,Rahma Tsania Oktavia,2026-12-07,2026-12-12,5,Rp 500000,Rp 0,-
+2026-12-07,K001.VIP.R03,Checkout,K001,VIP,Rahma Tsania Oktavia,2026-12-07,2026-12-12,1,Rp 100000,Rp 400000,123
+2026-12-07,K001.VIP.R01,Pembatalan Reservasi,K001,VIP,Syafira Grevinasari,2026-12-07,2026-12-14,0,Rp 0,Rp 0,-
+2026-12-07,K01.KELAS1.R04,Pembayaran Reservasi,K01,Kelas 1,Bintang Ramadhan,2026-12-07,2026-12-12,5,Rp 375000,Rp 0,-
+2026-12-07,K001.VIP.R03,Pembayaran Reservasi,K001,VIP,Rahma Tsania Oktavia,2026-12-07,2026-12-10,3,Rp 300000,Rp 200000,123
+2026-12-07,K05.VIP.R05,Pembayaran Reservasi,K05,VIP,Abrisam,2026-12-07,2026-12-17,10,Rp 1000000,Rp 111111,12345678
+2026-12-07,K03.KELAS3.R06,Pembatalan Reservasi,K03,Kelas 3,Bintang,2026-12-07,2026-12-22,0,Rp 0,Rp 0,-
+2026-12-07,K05.VIP.R05,Checkout,K05,VIP,Abrisam,2026-12-07,2026-12-20,1,Rp 100000,Rp 1200000,12345678
+2026-12-07,K002.VIP.R07,Pembatalan Reservasi,K002,VIP,laksana,2026-12-07,2026-12-12,0,Rp 0,Rp 0,-

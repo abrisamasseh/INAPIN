@@ -1,0 +1,7 @@
+nomor kamar,tipe kamar,tarif per hari,fasilitas,status,pasien,tgl masuk,tgl keluar,no nota
+K001,VIP,100000,"AC,TV",Terisi,Rahma Tsania Oktavia,2026-12-07,2026-12-10,K001.VIP.R03
+K002,VIP,100000,"AC,TV",Tersedia,-,-,-,-
+K01,Kelas 1,75000,TV,Terisi,Bintang Ramadhan,2026-12-07,2026-12-12,K01.KELAS1.R04
+K04,Kelas 1,60000,AC,Tersedia,-,-,-,-
+K05,VIP,100000,"AC, TV",Tersedia,-,-,-,-
+K06,Kelas 1,22500,Kipas Angin,Tersedia,-,-,-,-

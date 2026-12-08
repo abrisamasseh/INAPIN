@@ -1,0 +1,18 @@
+No Rujukan,Nama Pasien,NIK,Asal Rujukan,Status Rujukan,Tanggal
+R03,Rahma Tsania Oktavia,0000262410101072,Dokter,Aktif,2026-12-07
+R01,Syafira Grevinasari,0000262410101035,Puskesmas,Aktif,2026-12-07
+R04,Bintang Ramadhan,0000262410101073,Dokter,Terpakai,2026-12-07
+R03,Rahma Tsania Oktavia,0000262410101072,Dokter,Terpakai,2026-12-07
+R05,Abrisam,0000262410101041,Puskesmas,Aktif,2026-12-07
+R05,Abrisam,0000262410101041,Puskesmas,Terpakai,2026-12-07
+R06,Bintang,0000262410101073,Dokter,Aktif,2026-12-07
+R06,Bintang,0000262410101073,Dokter,Terpakai,2026-12-07
+R07,Laksana,0000262410101093,Puskesmas,Aktif,2026-12-07
+R07,Laksana,0000262410101093,Puskesmas,Terpakai,2026-12-07
+R02,Kopilu,0000262410101000,Dokter,Aktif,2026-12-07
+R02,Kopilu,0000262410101000,Dokter,Aktif,2026-12-07
+R02,Ayam,0000262410101001,Puskesmas,Aktif,2026-12-07
+R02,Ayam,0000262410101001,Dokter,Aktif,2026-12-07
+R02,Kopilu,0000262410101000,Dokter,Aktif,2026-12-07
+R02,Kopilu,0000262410101000,Puskesmas,Aktif,2026-12-07
+R02,Kopilu,0000262410101000,Puskesmas,Dihapus,2026-12-07
